@@ -1,13 +1,9 @@
-Lists of functions and their uses
+# Lists of functions and their uses
 
 ***
-
 Use `ls('package:MetamapsDB')` to list functions in the MetamapsDB package.
 
-
-
-
-* Lowest Common Ancestor
+## Lowest Common Ancestor
 `lca()`
 
 Finds the lowest common ancestor (LCA) of two given taxa, doesnt work for >2 taxon; 
