@@ -1,7 +1,4 @@
-Welcome to the metamaps wiki!
-
-
-Lists of examples 
+Lists of functions and their uses
 
 ***
 
