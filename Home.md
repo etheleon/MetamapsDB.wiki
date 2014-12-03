@@ -1,6 +1,5 @@
 # Lists of functions and their uses
 
-***
 Use `ls('package:MetamapsDB')` to list functions in the MetamapsDB package.
 
 ## Lowest Common Ancestor
