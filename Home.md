@@ -9,14 +9,18 @@ Finds the lowest common ancestor (LCA) of two given taxa, only takes 2 taxa at t
 but you can use recursion to find the LCA of more 3 or more taxon
 
 ```R
-#Simple implementation
+#Usage
+#Use recurse=F to find out more about the LCA (applicable only when you have 2 taxa)
+df <- lca(10090, 9606, recurse=F)
+
+#              name  taxid       rank
+#1 Euarchontoglires 314146 superorder
+
+#Recursive method to find LCA of 3 or more taxa
 #eg. Find LCA of 3 taxon
-#First finds LCA between 2 taxa
-lca1 <- lca(taxon1 = '9606', taxon2='10090')$taxid
 
-#Repeat with 3rd taxon
-lca(taxon1=lca1, taxon2 = '9589')
+taxa = c(314146,9598,10090)
+Reduce(f=lca, x=taxa, init=taxa[1])
 
-#Using reduce
 
 ```
