@@ -1,3 +1,11 @@
+#Usage
+
+First step to set the url and port of where neo4j is hosted.
+
+Begin by running `> connect(URL, port)` where URL is the location where the NEO4J graph database is hosted. 
+
+
+
 # Lists of functions and their uses
 
 Use `ls('package:MetamapsDB')` to list functions in the MetamapsDB package.
